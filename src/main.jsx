@@ -6,7 +6,7 @@ import router from './Routes/Routes.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    {/* Declarative Mode */}
+    {/* Declarative Mode  : */}
     {/* <BrowserRouter>
       <Routes>
         <Route path='/secret' element={<App />} />
